@@ -12,7 +12,7 @@ Highly recommended:
 
 ```bash
 CHECK_ALL_AUTH_DNS="true"
-AUTH_DNS_SERVER="root-dns.netcup.net"
+#AUTH_DNS_SERVER="root-dns.netcup.net"
 
 DNS_WAIT=10
 DNS_EXTRA_WAIT=60
